@@ -98,7 +98,7 @@ register and reused in the next calculation.
 
 ## Block Diagram
 
-![Lab 4 Diagram](Lab%204%20-%20Diagram.png)
+![Lab 4 Diagram](Lab%204%20-%20Diagram.png)(https://github.com/jmasangkay/ECE3300-Lab4/blob/main/Diagram/Lab%204%20-%20Diagram.png)
 
 ## Results
 
